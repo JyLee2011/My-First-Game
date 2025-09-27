@@ -1,0 +1,106 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://tileset.tres" type="TileSet" id=1]
+[ext_resource path="res://Player.tscn" type="PackedScene" id=2]
+[ext_resource path="res://pixil-frame-0.png" type="Texture" id=3]
+[ext_resource path="res://forest_mid.png" type="Texture" id=4]
+[ext_resource path="res://forest_short.png" type="Texture" id=5]
+[ext_resource path="res://forest_sky.png" type="Texture" id=6]
+[ext_resource path="res://forest_mountain.png" type="Texture" id=7]
+[ext_resource path="res://forest_back.png" type="Texture" id=8]
+[ext_resource path="res://7956585.png" type="Texture" id=9]
+
+[sub_resource type="CircleShape2D" id=1]
+radius = 36.2215
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 22, 35 )
+
+[node name="Node2D" type="Node2D"]
+position = Vector2( 643, -855 )
+__meta__ = {
+"_edit_horizontal_guides_": [  ]
+}
+
+[node name="KinematicBody2D" parent="." instance=ExtResource( 2 )]
+position = Vector2( -414, 1366 )
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = ExtResource( 1 )
+cell_size = Vector2( 47, 47 )
+format = 1
+tile_data = PoolIntArray( 720906, 3, 0, 720907, 3, 0, 720908, 3, 0, 786444, 3, 0, 786447, 3, 0, 786448, 3, 0, 786449, 3, 0, 786450, 3, 0, 851972, 3, 0, 851973, 3, 0, 851974, 3, 0, 851975, 3, 0, 851980, 3, 0, 851986, 3, 0, 851993, 3, 0, 851994, 3, 0, 851995, 3, 0, 851996, 3, 0, 851997, 3, 0, 851998, 3, 0, 851999, 3, 0, 852000, 3, 0, 852006, 3, 0, 852007, 3, 0, 917516, 3, 0, 917523, 3, 0, 917524, 3, 0, 917525, 3, 0, 917541, 3, 0, 917542, 3, 0, 917550, 3, 0, 917551, 3, 0, 917552, 3, 0, 917553, 3, 0, 983049, 3, 0, 983050, 3, 0, 983051, 3, 0, 983052, 3, 0, 983081, 3, 0, 983082, 3, 0, 983089, 3, 0, 1048587, 4, 0, 1048588, 4, 0, 1048589, 4, 0, 1048592, 4, 0, 1048625, 3, 0, 1114117, 3, 0, 1114118, 3, 0, 1114119, 3, 0, 1114120, 3, 0, 1114121, 3, 0, 1114122, 4, 0, 1114123, 4, 0, 1114124, 4, 0, 1114125, 4, 0, 1114126, 4, 0, 1114127, 3, 0, 1114128, 3, 0, 1114129, 3, 0, 1114130, 3, 0, 1114131, 3, 0, 1114132, 3, 0, 1114133, 3, 0, 1114134, 3, 0, 1114135, 3, 0, 1114136, 3, 0, 1114144, 3, 0, 1114145, 2, 0, 1114146, 2, 0, 1114147, 3, 0, 1114154, 3, 0, 1114155, 3, 0, 1114156, 3, 0, 1114157, 3, 0, 1114158, 3, 0, 1114160, 6, 0, 1114161, 3, 0, 1179663, 3, 0, 1179671, 3, 0, 1179694, 4, 0, 1179697, 3, 0, 1179698, 3, 0, 1179699, 3, 0, 1179700, 3, 0, 1179701, 3, 0, 1179702, 3, 0, 1179703, 3, 0, 1245184, 3, 0, 1245185, 3, 0, 1245186, 3, 0, 1245187, 3, 0, 1245199, 3, 0, 1245207, 3, 0, 1245211, 3, 0, 1245212, 3, 0, 1245213, 3, 0, 1245214, 3, 0, 1245222, 3, 0, 1245230, 3, 0, 1245238, 6, 0, 1245239, 3, 0, 1376255, 3, 0, 1310720, 3, 0, 1310743, 3, 0, 1310758, 3, 0, 1310759, 3, 0, 1310760, 3, 0, 1310761, 3, 0, 1310762, 3, 0, 1310766, 4, 0, 1310767, 6, 0, 1310775, 3, 0, 1441784, 3, 0, 1441785, 3, 0, 1441786, 3, 0, 1441787, 3, 0, 1441788, 3, 0, 1441789, 3, 0, 1441790, 3, 0, 1441791, 3, 0, 1376265, 3, 0, 1376266, 3, 0, 1376267, 3, 0, 1376268, 3, 0, 1376269, 3, 0, 1376270, 3, 0, 1376271, 3, 0, 1376272, 3, 0, 1376279, 3, 0, 1376302, 3, 0, 1376303, 3, 0, 1376304, 3, 0, 1376305, 3, 0, 1376306, 3, 0, 1376307, 3, 0, 1376308, 3, 0, 1376311, 3, 0, 1507316, 3, 0, 1507317, 3, 0, 1441795, 3, 0, 1441815, 3, 0, 1441818, 3, 0, 1441821, 3, 0, 1441824, 3, 0, 1441831, 3, 0, 1441838, 3, 0, 1441844, 3, 0, 1441846, 6, 0, 1441847, 3, 0, 1507330, 3, 0, 1507331, 3, 0, 1507351, 3, 0, 1507353, 3, 0, 1507354, 3, 0, 1507355, 4, 0, 1507356, 3, 0, 1507357, 3, 0, 1507358, 3, 0, 1507359, 3, 0, 1507360, 3, 0, 1507361, 4, 0, 1507362, 3, 0, 1507363, 3, 0, 1507364, 3, 0, 1507365, 4, 0, 1507366, 3, 0, 1507367, 3, 0, 1507368, 3, 0, 1507369, 4, 0, 1507370, 3, 0, 1507371, 3, 0, 1507372, 4, 0, 1507373, 3, 0, 1507374, 4, 0, 1507380, 3, 0, 1507383, 3, 0, 1638386, 3, 0, 1638387, 3, 0, 1638388, 3, 0, 1638389, 3, 0, 1638390, 3, 0, 1638391, 3, 0, 1638392, 3, 0, 1638393, 3, 0, 1638394, 4, 0, 1638395, 4, 0, 1638396, 4, 0, 1638397, 4, 0, 1638398, 3, 0, 1638399, 3, 0, 1572864, 3, 0, 1572865, 3, 0, 1572866, 3, 0, 1572867, 3, 0, 1572868, 3, 0, 1572869, 3, 0, 1572870, 3, 0, 1572871, 3, 0, 1572872, 3, 0, 1572873, 3, 0, 1572874, 4, 0, 1572875, 3, 0, 1572876, 3, 0, 1572877, 3, 0, 1572878, 3, 0, 1572879, 3, 0, 1572880, 3, 0, 1572881, 3, 0, 1572882, 3, 0, 1572883, 3, 0, 1572887, 2, 0, 1572910, 4, 0, 1572916, 3, 0, 1572919, 3, 0, 1703925, 3, 0, 1703929, 3, 0, 1638403, 3, 0, 1638422, 3, 0, 1638423, 2, 0, 1638446, 3, 0, 1638452, 3, 0, 1638453, 6, 0, 1638455, 3, 0, 1769461, 3, 0, 1769465, 3, 0, 1703939, 3, 0, 1703958, 3, 0, 1703959, 3, 0, 1703960, 3, 0, 1703961, 3, 0, 1703962, 3, 0, 1703963, 3, 0, 1703969, 3, 0, 1703970, 3, 0, 1703971, 3, 0, 1703972, 3, 0, 1703982, 3, 0, 1703988, 3, 0, 1703991, 3, 0, 1834997, 3, 0, 1835001, 3, 0, 1769475, 3, 0, 1769482, 4, 0, 1769483, 4, 0, 1769484, 3, 0, 1769485, 3, 0, 1769486, 3, 0, 1769487, 3, 0, 1769488, 4, 0, 1769489, 3, 0, 1769490, 4, 0, 1769491, 3, 0, 1769492, 3, 0, 1769493, 3, 0, 1769494, 3, 0, 1769495, 3, 0, 1769505, 3, 0, 1769506, 3, 0, 1769507, 3, 0, 1769508, 3, 0, 1769518, 3, 0, 1769519, 3, 0, 1769520, 3, 0, 1769521, 3, 0, 1769522, 3, 0, 1769523, 3, 0, 1769524, 3, 0, 1769526, 6, 0, 1769527, 3, 0, 1769528, 3, 0, 1769529, 3, 0, 1769530, 3, 0, 1769531, 3, 0, 1769532, 3, 0, 1769533, 3, 0, 1769534, 3, 0, 1900533, 3, 0, 1900542, 3, 0, 1835015, 3, 0, 1835031, 3, 0, 1835037, 3, 0, 1835038, 3, 0, 1835039, 3, 0, 1835041, 3, 0, 1835042, 3, 0, 1835043, 3, 0, 1835044, 3, 0, 1835070, 3, 0, 1966069, 3, 0, 1966078, 3, 0, 1900551, 3, 0, 1900567, 3, 0, 1900577, 3, 0, 1900578, 3, 0, 1900579, 3, 0, 1900580, 3, 0, 1900606, 3, 0, 2031605, 0, 0, 2031606, 0, 0, 2031607, 0, 0, 2031608, 0, 0, 2031609, 0, 0, 2031610, 0, 0, 2031611, 0, 0, 2031612, 0, 0, 2031613, 0, 0, 2031614, 0, 0, 2031615, 0, 0, 1966080, 0, 0, 1966081, 0, 0, 1966082, 0, 0, 1966083, 0, 0, 1966084, 0, 0, 1966085, 0, 0, 1966086, 0, 0, 1966087, 0, 0, 1966088, 0, 0, 1966089, 0, 0, 1966090, 0, 0, 1966091, 0, 0, 1966092, 0, 0, 1966093, 0, 0, 1966094, 0, 0, 1966095, 0, 0, 1966096, 0, 0, 1966097, 0, 0, 1966098, 0, 0, 1966099, 0, 0, 1966100, 0, 0, 1966101, 0, 0, 1966102, 0, 0, 1966103, 0, 0, 1966104, 0, 0, 1966105, 0, 0, 1966106, 0, 0, 1966107, 0, 0, 1966108, 0, 0, 1966109, 0, 0, 1966110, 0, 0, 1966111, 0, 0, 1966112, 0, 0, 1966113, 0, 0, 1966114, 0, 0, 1966115, 0, 0, 1966116, 0, 0, 1966117, 0, 0, 1966118, 0, 0, 1966119, 0, 0, 1966120, 0, 0, 1966121, 0, 0, 1966122, 0, 0, 1966123, 0, 0, 1966124, 0, 0, 1966125, 0, 0, 1966126, 0, 0, 1966127, 0, 0, 1966128, 0, 0, 1966129, 0, 0, 1966130, 0, 0, 1966131, 0, 0, 1966132, 0, 0, 1966133, 0, 0, 1966134, 0, 0, 1966135, 0, 0, 1966136, 0, 0, 1966137, 0, 0, 1966138, 0, 0, 1966139, 0, 0, 1966140, 0, 0, 1966141, 0, 0, 1966142, 0, 0 )
+
+[node name="Enemy" type="Area2D" parent="."]
+position = Vector2( -1242, 325 )
+
+[node name="Pixil-frame-0" type="Sprite" parent="Enemy"]
+position = Vector2( 1675.5, 1044 )
+scale = Vector2( 0.79, 0.76 )
+texture = ExtResource( 3 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy"]
+position = Vector2( 1676, 1045 )
+shape = SubResource( 1 )
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2( 643, -855 )
+motion_scale = Vector2( 0, 0 )
+motion_mirroring = Vector2( 3600, 0 )
+
+[node name="Sprite2" type="Sprite" parent="ParallaxBackground/ParallaxLayer2"]
+position = Vector2( 344, 474 )
+scale = Vector2( 2.01632, 1.60542 )
+texture = ExtResource( 6 )
+
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2( 643, -855 )
+motion_scale = Vector2( 0.1, 0.1 )
+motion_mirroring = Vector2( 3700, 0 )
+
+[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer6"]
+position = Vector2( 331, 518 )
+texture = ExtResource( 7 )
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2( 643, -855 )
+motion_scale = Vector2( 0.3, 0.3 )
+motion_mirroring = Vector2( 3800, 0 )
+
+[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer3"]
+position = Vector2( 342, 495 )
+texture = ExtResource( 8 )
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2( 643, -855 )
+motion_scale = Vector2( 0.5, 0.5 )
+motion_mirroring = Vector2( 3800, 0 )
+
+[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer4"]
+position = Vector2( 316, 658 )
+texture = ExtResource( 4 )
+
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2( 643, -855 )
+motion_scale = Vector2( 0.8, 0.8 )
+motion_mirroring = Vector2( 3800, 0 )
+
+[node name="Sprite" type="Sprite" parent="ParallaxBackground/ParallaxLayer5"]
+position = Vector2( 299, 718 )
+texture = ExtResource( 5 )
+
+[node name="Win" type="Area2D" parent="."]
+
+[node name="7956585" type="Sprite" parent="Win"]
+position = Vector2( 2889, 1375 )
+scale = Vector2( -0.116284, 0.135196 )
+texture = ExtResource( 9 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Win"]
+position = Vector2( 2889, 1375 )
+shape = SubResource( 2 )
+
+[connection signal="body_shape_entered" from="Enemy" to="KinematicBody2D" method="_on_Enemy_body_shape_entered"]
+[connection signal="body_shape_entered" from="Win" to="KinematicBody2D" method="_on_Win_body_shape_entered"]

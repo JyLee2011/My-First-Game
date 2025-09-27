@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Game Over.gd" type="Script" id=1]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control"]
+margin_left = 220.0
+margin_top = 247.0
+margin_right = 302.0
+margin_bottom = 276.0
+rect_scale = Vector2( 7.32778, 7.91066 )
+text = "GAME OVER!"
+
+[node name="Button" type="Button" parent="Control"]
+margin_left = 426.0
+margin_top = 392.0
+margin_right = 512.0
+margin_bottom = 418.0
+rect_scale = Vector2( 2.0498, 1.76 )
+text = "--Restart--"
+script = ExtResource( 1 )
+
+[connection signal="pressed" from="Control/Button" to="Control/Button" method="_on_button_pressed"]

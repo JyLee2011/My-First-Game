@@ -1,0 +1,89 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Tileset.png" type="Texture" id=1]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 24, 24.1237 )
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Grass" type="Sprite" parent="."]
+position = Vector2( 247, 236 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 48.5873, 64.231, 46.9617, 48.3956 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Grass"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grass/StaticBody2D"]
+shape = SubResource( 1 )
+
+[node name="Cobblestone" type="Sprite" parent="."]
+position = Vector2( 325, 236 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 175.81, 47.4905, 47.5465, 48.3013 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Cobblestone"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cobblestone/StaticBody2D"]
+shape = SubResource( 1 )
+
+[node name="Grass Bordered Cobblestone" type="Sprite" parent="."]
+position = Vector2( 403, 235 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( -0.671051, 111.244, 48.4139, 49.2942 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Grass Bordered Cobblestone"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Grass Bordered Cobblestone/StaticBody2D"]
+shape = SubResource( 1 )
+
+[node name="Cobblestone 2" type="Sprite" parent="."]
+position = Vector2( 478, 235 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 128.13, 48.7777, 47.8505, 47.3201 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Cobblestone 2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cobblestone 2/StaticBody2D"]
+shape = SubResource( 1 )
+
+[node name="Centre Grass" type="Sprite" parent="."]
+position = Vector2( 559, 236 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 48.2115, 110.568, 47.7573, 48.7541 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Centre Grass"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Centre Grass/StaticBody2D"]
+shape = SubResource( 1 )
+
+[node name="Hole" type="Sprite" parent="."]
+position = Vector2( 638, 235.75 )
+scale = Vector2( 1, 1.01064 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 176.404, -0.0968094, 47.5198, 47.8858 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Hole"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hole/StaticBody2D"]
+position = Vector2( 0, 0.247375 )
+shape = SubResource( 1 )
+
+[node name="Stone" type="Sprite" parent="."]
+position = Vector2( 719, 236 )
+scale = Vector2( 1, 1.01064 )
+texture = ExtResource( 1 )
+region_enabled = true
+region_rect = Rect2( 128.955, -0.0434666, 46.5862, 47.7543 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Stone"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Stone/StaticBody2D"]
+position = Vector2( 0, 0.247375 )
+shape = SubResource( 1 )
